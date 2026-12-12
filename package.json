@@ -1,0 +1,45 @@
+{
+  "name": "aestwave-summer-theme",
+  "displayName": "Aestwave Summer Theme",
+  "description": "A bright tropical summer VS Code theme in dark and light — sunset orange, tropical teal, palm green, sky blue and sunshine yellow.",
+  "version": "0.0.1",
+  "publisher": "AmelitaDelaTorre",
+    "repository": {
+    "type": "git",
+    "url": "https://github.com/aemiedev/aestwave-summer-theme"
+  },
+  "icon": "images/icon.jpeg",
+  "author": {
+    "name": "Amelita Dela Torre"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Themes"],
+  "keywords": [
+    "theme",
+    "summer",
+    "tropical",
+    "beach",
+    "ocean",
+    "colorful",
+    "bright",
+    "dark theme",
+    "light theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Aestwave Summer Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/summer-dark-color-theme.json"
+      },
+      {
+        "label": "Aestwave Summer Light",
+        "uiTheme": "vs",
+        "path": "./themes/summer-light-color-theme.json"
+      }
+    ]
+  },
+  "pricing": "Free"
+}
